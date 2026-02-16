@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-912D4ZR2HV"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-912D4ZR2HV');
+</script>
+
+<!-- Robust Anti-Reload (Blocking Live Server) -->
+<script>
+(function() {
+    const block = (m) => console.log("Blocking reload attempt: " + m);
+    try {
+        // Simple override
+        window.location.reload = function() { block("location.reload"); };
+        window.history.go = function() { block("history.go"); };
+        window.location.replace = function() { block("location.replace"); };
+        
+        // Prevent meta refresh
+        const preventRefresh = () => {
+            const refresh = document.querySelector('meta[http-equiv="refresh"]');
+            if (refresh) {
+                console.log("Blocking meta refresh");
+                refresh.remove();
+            }
+        };
+        setInterval(preventRefresh, 1000);
+
+        // Block beforeunload popup if it exists
+        window.addEventListener('beforeunload', (event) => {
+            event.stopImmediatePropagation();
+        }, true);
+
+    } catch(e) { console.error("Reload fix error:", e); }
+})();
+</script>
+
+    <meta charset="utf-8" />
+
+    <!--
+        
+        Mine Blocks
+        Game by Zanzlanz
+        
+        If you would like to embed Mine Blocks on your own site,
+        copy the embed code on https://mineblocks.com/1
+        or send me an email (found at https://zanzlanz.com/about).
+        
+        Thanks!
+        
+    -->
+    <title>Mineblocks - Play Online for Free</title>
+    <meta name="description" content="Play Mineblocks online for free. Unblocked and available on all devices. Experience the best Mineblocks gameplay now!"> 
+    <meta name="author" content="HSINI">
+
+    <meta id="viewport" name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <link rel="shortcut icon" type="image/png" href="./favicon.png" />
+    <script type="text/javascript" src="./MineBlocks.js?1638763664"></script>
+    <script src="/js/main.js"></script>
+    <script>
+      window.addEventListener(
+        "touchmove",
+        function (event) {
+          event.preventDefault();
+        },
+        { capture: false, passive: false }
+      );
+      /*if (typeof window.devicePixelRatio != 'undefined' && window.devicePixelRatio > 2) {
+			var meta = document.getElementById ("viewport");
+			meta.setAttribute ('content', 'width=device-width, initial-scale=' + (2 / window.devicePixelRatio) + ', user-scalable=no');
+		}*/
+      window.addEventListener(
+        "keydown",
+        function (e) {
+          // space and arrow keys
+          var matches = e.target.matches ? e.target.matches("input") : e.target.msMatchesSelector("input");
+          if (!matches && [32, 37, 38, 39, 40].indexOf(e.keyCode) > -1) {
+            e.preventDefault();
+          }
+        },
+        false
+      );
+      window.addEventListener("mousedown", function (e) {
+        if (e.button == 1) {
+          e.preventDefault();
+        }
+      });
+      window.addEventListener(
+        "wheel",
+        function (e) {
+          e.preventDefault();
+        },
+        { passive: false }
+      );
+
+      var errorNum = 0;
+      window.onerror = function (message, source, lineno, colno, error) {
+        if (errorNum++ > 10) return;
+        var stack = "";
+        if (error && error.stack) stack = error.stack;
+        else if (colno) stack = lineno + ":" + colno;
+        else stack = lineno;
+
+        var xmlHttp = new XMLHttpRequest();
+      };
+    </script>
+
+    <style>
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        overflow: hidden;
+      }
+      #content {
+        position: absolute;
+        background: #000000;
+        width: 100%;
+        height: 100%;
+      }
+      #warningPopupWrapper {
+        pointer-events: none;
+        width: 100%;
+        position: fixed;
+        bottom: 30px;
+        opacity: 0;
+        transition: bottom 0.5s, opacity 0.5s;
+      }
+      #warningPopupWrapper.open {
+        pointer-events: auto;
+        bottom: 50px;
+        opacity: 1;
+      }
+      #warningPopup {
+        background: #ffcc00;
+        border-radius: 10px;
+        width: 75%;
+        max-width: 400px;
+        padding: 10px;
+        font-size: 16px;
+        font-family: Verdana;
+        color: #000000;
+        margin-left: auto;
+        margin-right: auto;
+      }
+    </style>
+  
+    <meta property="og:title" content="Mineblocks - Play Online for Free">
+    <meta property="og:description" content="Play Mineblocks online for free. Unblocked and available on all devices. Experience the best Mineblocks gameplay now!">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://unlockedgames.io/mineblocks/">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": [
+    "VideoGame",
+    "SoftwareApplication"
+  ],
+  "name": "Mineblocks",
+  "description": "Play Mineblocks online for free. Unblocked and available on all devices. Experience the best Mineblocks gameplay now!",
+  "url": "https://unlockedgames.io/mineblocks/",
+  "applicationCategory": "Game",
+  "operatingSystem": "Any",
+  "genre": "Arcade",
+  "inLanguage": "en",
+  "isAccessibleForFree": true
+}</script>
+
+    <meta property="og:title" content="Mineblocks - Play Online for Free">
+    <meta property="og:description" content="Play Mineblocks online for free. Unblocked and available on all devices. Experience the best Mineblocks gameplay now!">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://unlockedgames.io/mineblocks/">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": [
+    "VideoGame",
+    "SoftwareApplication"
+  ],
+  "name": "Mineblocks",
+  "description": "Play Mineblocks online for free. Unblocked and available on all devices. Experience the best Mineblocks gameplay now!",
+  "url": "https://unlockedgames.io/mineblocks/",
+  "applicationCategory": "Game",
+  "operatingSystem": "Any",
+  "genre": "Arcade",
+  "inLanguage": "en",
+  "isAccessibleForFree": true
+}</script>
+
+    <meta property="og:title" content="Mineblocks - Play Online for Free">
+    <meta property="og:description" content="Play Mineblocks online for free. Unblocked and available on all devices. Experience the best Mineblocks gameplay now!">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://unlockedgames.io/mineblocks/">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": [
+    "VideoGame",
+    "SoftwareApplication"
+  ],
+  "name": "Mineblocks",
+  "description": "Play Mineblocks online for free. Unblocked and available on all devices. Experience the best Mineblocks gameplay now!",
+  "url": "https://unlockedgames.io/mineblocks/",
+  "applicationCategory": "Game",
+  "operatingSystem": "Any",
+  "genre": "Arcade",
+  "inLanguage": "en",
+  "isAccessibleForFree": true
+}</script>
+
+    <meta property="og:title" content="Mineblocks - Play Online for Free">
+    <meta property="og:description" content="Play Mineblocks online for free. Unblocked and available on all devices. Experience the best Mineblocks gameplay now!">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://unlockedgames.io/mineblocks/">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": [
+    "VideoGame",
+    "SoftwareApplication"
+  ],
+  "name": "Mineblocks",
+  "description": "Play Mineblocks online for free. Unblocked and available on all devices. Experience the best Mineblocks gameplay now!",
+  "url": "https://unlockedgames.io/mineblocks/",
+  "applicationCategory": "Game",
+  "operatingSystem": "Any",
+  "genre": "Arcade",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "author": {
+    "@type": "Person",
+    "name": "HSINI"
+  }
+}</script>
+
+    <meta property="og:title" content="Mineblocks - Play Online for Free">
+    <meta property="og:description" content="Play Mineblocks online for free. Unblocked and available on all devices. Experience the best Mineblocks gameplay now!">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://unlockedgames.io/mineblocks/">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": [
+    "VideoGame",
+    "SoftwareApplication"
+  ],
+  "name": "Mineblocks",
+  "description": "Play Mineblocks online for free. Unblocked and available on all devices. Experience the best Mineblocks gameplay now!",
+  "url": "https://unlockedgames.io/mineblocks/",
+  "applicationCategory": "Game",
+  "operatingSystem": "Any",
+  "genre": "Arcade",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "author": {
+    "@type": "Person",
+    "name": "HSINI"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "hsinidev"
+  }
+}</script>
+</head>
+  <body>
+    <div id="content"></div>
+    <div id="warningPopupWrapper">
+      <div id="warningPopup">
+        <div style="padding-bottom: 2px; font-weight: bold;">Oh no! "Hardware Acceleration" is off.</div>
+        <span style="font-size: 15px;">
+          Mine Blocks will probably be laggy for you.
+          <br />
+          <a href="https://zanz.net/webgl" style="color: inherit;" target="_blank">Enable Hardware Acceleration</a>
+        </span>
+      </div>
+    </div>
+
+    <script type="text/javascript">
+      window.hardwareAccelerationWarning = function () {
+        document.getElementById("warningPopupWrapper").classList.add("open");
+        setTimeout(function () {
+          document.getElementById("warningPopupWrapper").classList.remove("open");
+        }, 7500);
+      };
+
+      lime.embed("Mine Blocks", "content", 0, 0);
+    </script>
+  
+<!-- SEO CONTENT (Hidden) -->
+<div class="seo-generated-content" style="display:none; visibility:hidden;">
+<h2>What is Mineblocks?</h2>
+
+<h3>A Brief Overview</h3>
+Mineblocks is a popular browser-based game that challenges players to excavate and build a thriving underground colony while managing resources and navigating obstacles. Players start with a small plot of land and must gather materials, build structures, and fend off hostile creatures to ensure their survival.
+
+<h2>How to Play</h2>
+
+To play Mineblocks, follow these steps:
+
+<ul>
+  <li><p>Click on the planet to enter its surface.</p></li>
+  <li><p>Dig for resources using your shovel.</p></li>
+  <li><p>Built structures like homes, farms, and storage units can be constructed.</p></li>
+  <li><p>Fight off hostile creatures that appear on the surface.</p></li>
+  <li><p>Collect minerals and resources to build and upgrade your colony.</p></li>
+</ul>
+
+<h3>Controls and Objective</h3>
+To play Mineblocks, use the following controls:
+• Click on the planet to enter its surface.
+• Dig for resources using your shovel.
+• Build structures like homes, farms, and storage units.
+• Fight off hostile creatures that appear on the surface.
+
+The objective of the game is to survive as long as possible while managing your resources and building a thriving underground colony. Players must balance short-term needs with long-term goals, making Mineblocks a challenging and engaging experience.
+
+<h2>Tips and Tricks for Success</h2>
+
+<p>Here are some tips to help you succeed in Mineblocks:</p>
+<ul>
+  <li><p>Clean up your surface regularly to prevent resource depletion.</p></li>
+  <li><p>Build in clusters to increase storage space and efficiency.</p></li>
+  <li><p>Invest in quality structures to improve resource gathering and defense.</p></li>
+  <li><p>Upgrade your equipment regularly to access new resources and abilities.</p></li>
+</ul>
+
+<h2>Why You Should Play Mineblocks</h2>
+
+<p>Mineblocks offers a unique blend of strategy, exploration, and survival elements that sets it apart from other browser games. Here are some reasons why you should try Mineblocks:</p>
+<ul>
+  <li><p>Accessible and easy to learn, making it perfect for casual players.</p></li>
+  <li><p>High replayability due to random events and variable resources.</p></li>
+  <li><p>Come together with friends and family in local multiplayer mode.</p></li>
+</ul>
+
+<h2>Get Ready to Mineblocks!</h2>
+
+<p>Download Mineblocks now and start excavating your way to a thriving underground colony. With its engaging gameplay, beautiful graphics, and addictive mechanics, Mineblocks is sure to keep you hooked for hours on end.</p>
+</div>
+<script>
+    // Silently block specific Live Server reload triggers if possible
+    
+</script>
+</body>
+</html>
